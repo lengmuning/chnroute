@@ -212,14 +212,19 @@
     "anobii.com";
     "anonfiles.com";
     "anonymouse.org";
+    "ant.dev";
     "anthonycalzadilla.com";
+    "anthropic-com.ghost.io";
     "anthropic.auth0.com";
     "anthropic.com";
+    "anthropic.com.cdn.cloudflare.net";
+    "anthropic.team";
     "antigravity-auto-updater-974169037036.us-central1.run.app";
     "antigravity-unleash.goog";
     "antigravity.google";
     "antiwave.net";
     "antpool.com";
+    "antspace.dev";
     "anuneko.com";
     "anysex.com";
     "ao3.org";
@@ -525,6 +530,7 @@
     "brizzly.com";
     "broadpressinc.com";
     "brookings.edu";
+    "browser-intake-us5-datadoghq.com";
     "brutaltgp.com";
     "bsky.app";
     "bsky.chat";
@@ -557,6 +563,7 @@
     "businessinsider.com";
     "businesstoday.com.tw";
     "busu.org";
+    "buygpt.pro";
     "buzzorange.com";
     "buzzsprout.com";
     "bvpn.com";
@@ -655,6 +662,7 @@
     "cfr.org";
     "cg.play-analytics.com";
     "cgdepot.org";
+    "challenges.cloudflare.com";
     "change.org";
     "changp.com";
     "channelnewsasia.com";
@@ -664,6 +672,7 @@
     "character.ai";
     "chat.com";
     "chat.lmsys.org";
+    "chatbotclaude.com";
     "chatgpt.com";
     "chatgpt.site";
     "chatpdf.com";
@@ -752,10 +761,18 @@
     "ck101.com";
     "clashyun.com";
     "classicalguitarblog.net";
+    "clau.de";
     "claude.ai";
     "claude.app";
     "claude.com";
+    "claude.dev";
+    "claude.new";
+    "claude.site";
+    "claudeacademy.com";
+    "claudemcpclient.com";
     "claudemcpcontent.com";
+    "claudepages.dev";
+    "claudestudio.com";
     "claudeusercontent.com";
     "cldr.unicode.org";
     "clearsurance.com";
@@ -799,6 +816,7 @@
     "codeskulptor.org";
     "cofacts.tw";
     "coffeemanga.to";
+    "cohere.com";
     "coinbase.com";
     "coinbene.com";
     "coinex.com";
@@ -1081,6 +1099,7 @@
     "eevpn.com";
     "efksoft.com";
     "efukt.com";
+    "ehgt.org";
     "eic-av.com";
     "eireinikotaerukai.com";
     "eksisozluk.com";
@@ -1806,6 +1825,7 @@
     "hbg.com";
     "hbo.com";
     "hbomax.com";
+    "hcaptcha.com";
     "hdtvb.net";
     "hdzog.com";
     "heartyit.com";
@@ -2048,6 +2068,10 @@
     "instagram.com";
     "institut-tibetain.org";
     "interactivebrokers.com";
+    "intercom-messenger.com";
+    "intercom.io";
+    "intercomassets.com";
+    "intercomcdn.com";
     "internet.org";
     "internetfreedom.org";
     "internetpopculture.com";
@@ -2095,6 +2119,7 @@
     "itemfix.com";
     "itiger.com";
     "itigerup.com";
+    "itsacg.com";
     "itshidden.com";
     "itweet.net";
     "iuhrdf.org";
@@ -2510,6 +2535,7 @@
     "mobatek.net";
     "mobile01.com";
     "mobileways.de";
+    "mobilism.org";
     "moby.to";
     "mod.io";
     "modernchinastudies.org";
@@ -2662,6 +2688,7 @@
     "nfscofficial.com";
     "nftstorage.link";
     "nga.mil";
+    "nhentai.com";
     "nhentai.net";
     "nic.cz.cc";
     "nic.gov";
@@ -3063,6 +3090,7 @@
     "quran.com";
     "qz.com";
     "r-pool.net";
+    "r.stripe.com";
     "r0.ru";
     "r10s.jp";
     "r18.com";
@@ -3236,6 +3264,7 @@
     "sehuatang.net";
     "sehuatang.org";
     "sensortower.com";
+    "servd-anthropic-website.b-cdn.net";
     "sesawe.net";
     "sethwklein.net";
     "setn.com";
@@ -3280,6 +3309,7 @@
     "shwchurch3.com";
     "sidelinesnews.com";
     "sider.ai";
+    "siftscience.com";
     "signal.org";
     "silvergatebank.com";
     "simbolostwitter.com";
@@ -3419,6 +3449,7 @@
     "static.pocketcasts.com";
     "static.shemalez.com";
     "staticflickr.com";
+    "statsigapi.net";
     "stboy.net";
     "stc.com.sa";
     "steamcommunity.com";
@@ -3904,12 +3935,15 @@
     "urchin.com";
     "urlborg.com";
     "urlparser.com";
+    "us.sentry.io";
+    "us5.datadoghq.com";
     "usacn.com";
     "usaip.eu";
     "uscardforum.com";
     "uscg.mil";
     "uscnpm.org";
     "use.typekit.net";
+    "usefathom.com";
     "usercontent.goog";
     "usfk.mil";
     "usma.edu";
@@ -4158,6 +4192,7 @@
     "wisevid.com";
     "wispbyte.com";
     "withgoogle.com";
+    "withpersona.com";
     "withyoutube.com";
     "witopia.net";
     "wizcrafts.net";
@@ -4337,6 +4372,7 @@
     "yobit.net";
     "yobt.tv";
     "yogichen.org";
+    "yoti.com";
     "you-get.org";
     "you.com";
     "youjizz.com";
@@ -4442,4 +4478,4 @@
 }
 
 /ip dns cache flush
-/log info "GFW domain list updated with 4430 domains"
+/log info "GFW domain list updated with 4466 domains"
