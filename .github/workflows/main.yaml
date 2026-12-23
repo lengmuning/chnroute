@@ -3,7 +3,7 @@ name: Make and Commit
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 21 * * *'  # Run daily at 21:00 UTC
+    - cron: '0 19 * * *'  # Run daily at 19:00 UTC (03:00 CST)
   push:
     branches:
       - master
