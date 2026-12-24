@@ -279,6 +279,7 @@ areca-backup.org
 arena.ai
 arena.taipei
 arethusa.su
+arkoselabs.com
 arlingtoncemetery.mil
 arte.tv
 artstation.com
@@ -310,6 +311,7 @@ atlanta168.com
 atnext.com
 auctions.yahoo.co.jp
 audacy.com
+auth0.com
 autodraw.com
 av.movie
 av01.tv
@@ -805,6 +807,7 @@ co.ng.mil
 coat.co.jp
 cobinhood.com
 cochina.org
+codeium.com
 codeshare.io
 codeskulptor.org
 cofacts.tw
@@ -890,6 +893,9 @@ ctwant.com
 cuiweiping.net
 culture.tw
 cumlouder.com
+cursor-cdn.com
+cursor.com
+cursor.sh
 curvefish.com
 cusp.hk
 cutout.pro
@@ -946,6 +952,7 @@ deck.new
 decodet.co
 deepai.org
 deepmind.com
+deepmind.google
 deezer.com
 deja.com
 delcamp.net
@@ -1097,6 +1104,7 @@ eic-av.com
 eireinikotaerukai.com
 eksisozluk.com
 elconfidencial.com
+elevenlabs.io
 elgoog.im
 elpais.com
 emule-ed2k.com
@@ -1226,6 +1234,7 @@ fbcdn.net
 fbsbx.com
 fbworkmail.com
 fc2cn.com
+featuregates.org
 feedburner.com
 feeder.co
 feedly.com
@@ -1778,6 +1787,7 @@ greenvpn.net
 grindr.com
 grok.com
 grokipedia.com
+groq.com
 ground.news
 gsearch.media
 gsp.target.com
@@ -1844,6 +1854,7 @@ hexieshe.com
 hexieshe.xyz
 hexxeh.net
 heyuedi.com
+hf.co
 hicairo.com
 hiccears.com
 hidden-advent.org
@@ -2174,6 +2185,7 @@ jpl.nasa.gov
 jsdelivr.net
 jtvnw.net
 jukujo-club.com
+jules.google
 juliepost.com
 juliereyc.com
 junauza.com
@@ -2250,6 +2262,7 @@ kzaobao.com
 kzeng.info
 lab.skk.moe
 labiennale.org
+labs.google
 lagranepoca.com
 lala.im
 lama.com.tw
@@ -2369,6 +2382,7 @@ ltn.com.tw
 luckydesigner.space
 luckymobile.ca
 ludepress.com
+lumalabs.ai
 lupm.org
 lushstories.com
 lvhai.org
@@ -2474,6 +2488,7 @@ mgstage.com
 mh4u.org
 mhwindow.org
 microvpn.com
+midjourney.com
 mihua.org
 mij.rip
 mikanani.me
@@ -2716,6 +2731,7 @@ nordstromrack.com
 nordvpn.com
 nos.nl
 note.com
+notebooklm.google
 notepad-plus-plus.org
 nottinghampost.com
 now.com
@@ -2753,6 +2769,8 @@ nytimes.map.fastly.net
 nytimg.com
 nytstyle.com
 o3o.ca
+oaistatic.com
+oaiusercontent.com
 oanda.com
 oann.com
 obyte.org
@@ -2815,6 +2833,7 @@ opencritic.com
 opendemocracy.net
 openid.net
 openleaks.org
+openrouter.ai
 opensea.io
 openstreetmap.org
 opentech.fund
@@ -2999,6 +3018,7 @@ pourquoi.tw
 power.com
 powerapple.com
 powercx.com
+pplx.ai
 ppy.sh
 prayforchina.net
 prcleader.org
@@ -3146,6 +3166,7 @@ religionnews.com
 renminbao.com
 rentry.co
 renyurenquan.org
+replicate.com
 resilio.com
 resistchina.org
 restofworld.org
@@ -3193,6 +3214,7 @@ rule34.us
 rule34.xxx
 rule34video.com
 rumble.com
+runwayml.com
 rustdesk.com
 rusvpn.com
 ruten.com.tw
@@ -3728,6 +3750,7 @@ tn3.shemalez.com
 tnaflix.com
 tnp.org
 to-porno.com
+together.ai
 togetter.com
 token.im
 tokenlon.im
@@ -4174,6 +4197,7 @@ wiktionary.org
 willw.net
 wilsoncenter.org
 windscribe.com
+windsurf.com
 windy.com
 wingamestore.com
 wingy.site

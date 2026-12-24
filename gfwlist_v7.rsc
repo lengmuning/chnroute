@@ -286,6 +286,7 @@
     "arena.ai";
     "arena.taipei";
     "arethusa.su";
+    "arkoselabs.com";
     "arlingtoncemetery.mil";
     "arte.tv";
     "artstation.com";
@@ -317,6 +318,7 @@
     "atnext.com";
     "auctions.yahoo.co.jp";
     "audacy.com";
+    "auth0.com";
     "autodraw.com";
     "av.movie";
     "av01.tv";
@@ -812,6 +814,7 @@
     "coat.co.jp";
     "cobinhood.com";
     "cochina.org";
+    "codeium.com";
     "codeshare.io";
     "codeskulptor.org";
     "cofacts.tw";
@@ -897,6 +900,9 @@
     "cuiweiping.net";
     "culture.tw";
     "cumlouder.com";
+    "cursor-cdn.com";
+    "cursor.com";
+    "cursor.sh";
     "curvefish.com";
     "cusp.hk";
     "cutout.pro";
@@ -953,6 +959,7 @@
     "decodet.co";
     "deepai.org";
     "deepmind.com";
+    "deepmind.google";
     "deezer.com";
     "deja.com";
     "delcamp.net";
@@ -1104,6 +1111,7 @@
     "eireinikotaerukai.com";
     "eksisozluk.com";
     "elconfidencial.com";
+    "elevenlabs.io";
     "elgoog.im";
     "elpais.com";
     "emule-ed2k.com";
@@ -1233,6 +1241,7 @@
     "fbsbx.com";
     "fbworkmail.com";
     "fc2cn.com";
+    "featuregates.org";
     "feedburner.com";
     "feeder.co";
     "feedly.com";
@@ -1785,6 +1794,7 @@
     "grindr.com";
     "grok.com";
     "grokipedia.com";
+    "groq.com";
     "ground.news";
     "gsearch.media";
     "gsp.target.com";
@@ -1851,6 +1861,7 @@
     "hexieshe.xyz";
     "hexxeh.net";
     "heyuedi.com";
+    "hf.co";
     "hicairo.com";
     "hiccears.com";
     "hidden-advent.org";
@@ -2181,6 +2192,7 @@
     "jsdelivr.net";
     "jtvnw.net";
     "jukujo-club.com";
+    "jules.google";
     "juliepost.com";
     "juliereyc.com";
     "junauza.com";
@@ -2257,6 +2269,7 @@
     "kzeng.info";
     "lab.skk.moe";
     "labiennale.org";
+    "labs.google";
     "lagranepoca.com";
     "lala.im";
     "lama.com.tw";
@@ -2376,6 +2389,7 @@
     "luckydesigner.space";
     "luckymobile.ca";
     "ludepress.com";
+    "lumalabs.ai";
     "lupm.org";
     "lushstories.com";
     "lvhai.org";
@@ -2481,6 +2495,7 @@
     "mh4u.org";
     "mhwindow.org";
     "microvpn.com";
+    "midjourney.com";
     "mihua.org";
     "mij.rip";
     "mikanani.me";
@@ -2723,6 +2738,7 @@
     "nordvpn.com";
     "nos.nl";
     "note.com";
+    "notebooklm.google";
     "notepad-plus-plus.org";
     "nottinghampost.com";
     "now.com";
@@ -2760,6 +2776,8 @@
     "nytimg.com";
     "nytstyle.com";
     "o3o.ca";
+    "oaistatic.com";
+    "oaiusercontent.com";
     "oanda.com";
     "oann.com";
     "obyte.org";
@@ -2822,6 +2840,7 @@
     "opendemocracy.net";
     "openid.net";
     "openleaks.org";
+    "openrouter.ai";
     "opensea.io";
     "openstreetmap.org";
     "opentech.fund";
@@ -3006,6 +3025,7 @@
     "power.com";
     "powerapple.com";
     "powercx.com";
+    "pplx.ai";
     "ppy.sh";
     "prayforchina.net";
     "prcleader.org";
@@ -3153,6 +3173,7 @@
     "renminbao.com";
     "rentry.co";
     "renyurenquan.org";
+    "replicate.com";
     "resilio.com";
     "resistchina.org";
     "restofworld.org";
@@ -3200,6 +3221,7 @@
     "rule34.xxx";
     "rule34video.com";
     "rumble.com";
+    "runwayml.com";
     "rustdesk.com";
     "rusvpn.com";
     "ruten.com.tw";
@@ -3735,6 +3757,7 @@
     "tnaflix.com";
     "tnp.org";
     "to-porno.com";
+    "together.ai";
     "togetter.com";
     "token.im";
     "tokenlon.im";
@@ -4181,6 +4204,7 @@
     "willw.net";
     "wilsoncenter.org";
     "windscribe.com";
+    "windsurf.com";
     "windy.com";
     "wingamestore.com";
     "wingy.site";
@@ -4478,4 +4502,4 @@
 }
 
 /ip dns cache flush
-/log info "GFW domain list updated with 4466 domains"
+/log info "GFW domain list updated with 4490 domains"
