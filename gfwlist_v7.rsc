@@ -779,6 +779,8 @@
     "cldr.unicode.org";
     "clearsurance.com";
     "clementine-player.org";
+    "clerk.accounts.dev";
+    "clerk.com";
     "clinica-tibet.ru";
     "clipconverter.cc";
     "cloud.dify.ai";
@@ -986,6 +988,7 @@
     "disconnect.me";
     "discord.com";
     "discord.gg";
+    "discord.media";
     "discordapp.com";
     "discordapp.net";
     "discuss.com.hk";
@@ -1476,6 +1479,7 @@
     "gfwbao.com";
     "ggpht.com";
     "ggssl.com";
+    "ghcr.io";
     "ghidra-sre.org";
     "ghostpath.com";
     "ghut.org";
@@ -2202,6 +2206,7 @@
     "justmysocks1.net";
     "justmysockscn.com";
     "juziyue.com";
+    "k8s.io";
     "ka-wai.com";
     "kadokawa.co.jp";
     "kagyu.org.za";
@@ -2875,6 +2880,7 @@
     "pacom.mil";
     "pacopacomama.com";
     "page.link";
+    "pages.dev";
     "paimon.moe";
     "pancakeswap.finance";
     "pandafan.pub";
@@ -2969,6 +2975,7 @@
     "pixiv.org";
     "pixivsketch.net";
     "pixnet.net";
+    "pkg.dev";
     "pki.goog";
     "pkqjiasu.com";
     "pkuanvil.com";
@@ -3101,6 +3108,7 @@
     "qstatus.com";
     "qtrac.eu";
     "quakemachinex.com";
+    "quay.io";
     "questvisual.com";
     "quitccp.org";
     "quiz.directory";
@@ -3254,6 +3262,7 @@
     "sb.sb";
     "sbme.me";
     "sbti.unun.dev";
+    "scdn.co";
     "schema.org";
     "schwab.co.uk";
     "schwab.com";
@@ -3512,6 +3521,8 @@
     "suno.ai";
     "suno.com";
     "sunporno.com";
+    "supabase.co";
+    "supabase.com";
     "supchina.com";
     "superpages.com";
     "supervpn.net";
@@ -4009,6 +4020,7 @@
     "venetianmacao.com";
     "ventureswell.com";
     "vercel.app";
+    "vercel.com";
     "vern.cc";
     "verybs.com";
     "vevo.com";
@@ -4502,4 +4514,4 @@
 }
 
 /ip dns cache flush
-/log info "GFW domain list updated with 4490 domains"
+/log info "GFW domain list updated with 4502 domains"

@@ -772,6 +772,8 @@ claudeusercontent.com
 cldr.unicode.org
 clearsurance.com
 clementine-player.org
+clerk.accounts.dev
+clerk.com
 clinica-tibet.ru
 clipconverter.cc
 cloud.dify.ai
@@ -979,6 +981,7 @@ discoins.com
 disconnect.me
 discord.com
 discord.gg
+discord.media
 discordapp.com
 discordapp.net
 discuss.com.hk
@@ -1469,6 +1472,7 @@ gfwatch.org
 gfwbao.com
 ggpht.com
 ggssl.com
+ghcr.io
 ghidra-sre.org
 ghostpath.com
 ghut.org
@@ -2195,6 +2199,7 @@ justmysocks.net
 justmysocks1.net
 justmysockscn.com
 juziyue.com
+k8s.io
 ka-wai.com
 kadokawa.co.jp
 kagyu.org.za
@@ -2868,6 +2873,7 @@ pachosting.com
 pacom.mil
 pacopacomama.com
 page.link
+pages.dev
 paimon.moe
 pancakeswap.finance
 pandafan.pub
@@ -2962,6 +2968,7 @@ pixiv.net
 pixiv.org
 pixivsketch.net
 pixnet.net
+pkg.dev
 pki.goog
 pkqjiasu.com
 pkuanvil.com
@@ -3094,6 +3101,7 @@ qq.co.za
 qstatus.com
 qtrac.eu
 quakemachinex.com
+quay.io
 questvisual.com
 quitccp.org
 quiz.directory
@@ -3247,6 +3255,7 @@ saveuighur.org
 sb.sb
 sbme.me
 sbti.unun.dev
+scdn.co
 schema.org
 schwab.co.uk
 schwab.com
@@ -3505,6 +3514,8 @@ sunmedia.ca
 suno.ai
 suno.com
 sunporno.com
+supabase.co
+supabase.com
 supchina.com
 superpages.com
 supervpn.net
@@ -4002,6 +4013,7 @@ vegasred.com
 venetianmacao.com
 ventureswell.com
 vercel.app
+vercel.com
 vern.cc
 verybs.com
 vevo.com
